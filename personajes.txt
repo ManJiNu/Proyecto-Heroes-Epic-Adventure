@@ -1,0 +1,16 @@
+nombre,pelicula,rol,hp,atk,def,avatar
+Omni-Man,Invincible,Atacante,95,28,8,avatares/omni-man.png
+Invencible,Invincible,Balanceado,110,22,14,avatares/invencible.png
+Homelander,The Boys,Atacante,100,26,10,avatares/homelander.png
+Harley Quinn,DC,Balanceado,105,19,15,avatares/harleyquinn.png
+Joker,DC,Balanceado,100,18,16,avatares/joker.png
+Riddler,DC,Balanceado,95,17,16,avatares/riddler.png
+Spiderman,Marvel,Atacante,100,21,12,avatares/spiderman.png
+Black Cat,Marvel,Atacante,90,23,10,avatares/blackcat.png
+Robin,DC,Balanceado,108,18,15,avatares/robin.png
+Hiedra Venenosa,DC,Magico,115,19,14,avatares/hiedravenenosa.png
+Duende Verde,Marvel,Atacante,98,23,11,avatares/duendeverde.png
+Atom Eve,Invincible,Magico,110,20,14,avatares/atom-eve.png
+Peacemaker,DC,Atacante,95,24,10,avatares/peacemaker.png
+Wonder Woman,DC,Defensor,140,15,22,avatares/wonderwoman.png
+Deadpool,Marvel,Balanceado,112,20,13,avatares/deadpool.png
